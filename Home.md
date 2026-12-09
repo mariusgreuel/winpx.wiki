@@ -8,3 +8,8 @@ Welcome to the WinPX documentation!
 - [Debugging Proxy Issues](Debugging-Proxy-Issues)
 - [Debugging WinPX](Debugging-WinPX)
 - [FAQ](FAQ)
+
+## Claude Code Reports
+
+- [Security Review](Claude-Code-Security-Review)
+- [Proxy Performance Analysis](Claude-Code-Proxy-Performance-Analysis)
